@@ -1,0 +1,7 @@
+{
+  "name": "osv-xss-security-test-2026",
+  "version": "1.0.0",
+  "description": "Test package for OSV.dev XSS security research (Google VRP Issue 512669343). This package is intentionally empty.",
+  "main": "index.js",
+  "license": "MIT"
+}
